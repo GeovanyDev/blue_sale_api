@@ -1,10 +1,10 @@
 {
     'name': "Blue Sale Api",
 
-    'summary': "Blue Sale Api",
+    'summary': "API REST (JSON-RPC) para la creación de órdenes de venta en Odoo desde sistemas externos, autenticada mediante API Keys.",
 
     'description': """
-        Blue Sale Api
+        API REST (JSON-RPC) para la creación de órdenes de venta en Odoo desde sistemas externos, autenticada mediante API Keys.
     """,
 
     'author': "Geovany",
